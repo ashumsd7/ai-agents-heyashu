@@ -16,7 +16,7 @@ const config = {
 
 const menuItems = await getMenu()
 
-const question = " Do you have Samosa ?" + "\n\n Menu Items " + JSON.stringify(menuItems)
+const question = " Hi ?" + "\n\n Menu Items " + JSON.stringify(menuItems)
 
 const response = await client.responses.create({
     ...config,
